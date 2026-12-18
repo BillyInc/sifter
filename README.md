@@ -3,7 +3,7 @@
 **Automated Due Diligence for Web3 Projects**
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Next.js](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
 
 ---
@@ -146,7 +146,7 @@ Composite Score = Σ (Metric Score × Metric Weight)
 
 ### Tech Stack
 
-- **Framework**: Next.js 14 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript 5.0
 - **Styling**: Tailwind CSS
 - **Database**: PostgreSQL with Prisma ORM
